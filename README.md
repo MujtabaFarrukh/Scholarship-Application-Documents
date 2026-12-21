@@ -4,6 +4,10 @@
 
 A practical library of **14 application PDFs**: statements of purpose, academic CVs, recommendation letters, and a scholarship guide.
 
+[![GitHub stars](https://img.shields.io/github/stars/MujtabaFarrukh/Scholarship-Application-Documents?style=flat-square&label=Stars)](https://github.com/MujtabaFarrukh/Scholarship-Application-Documents/stargazers) [![GitHub forks](https://img.shields.io/github/forks/MujtabaFarrukh/Scholarship-Application-Documents?style=flat-square&label=Forks)](https://github.com/MujtabaFarrukh/Scholarship-Application-Documents/forks) ![README badge hits](https://visitor-badge.laobi.icu/badge?page_id=MujtabaFarrukh.Scholarship-Application-Documents&left_text=README%20hits)
+
+<sub>The visitor badge counts hits reported by a third-party counter, not verified unique GitHub visitors.</sub>
+
 ## My scholarship and admission journey
 
 I received the **Erasmus Mundus DREAM scholarship**. It’s one of **five scholarship and admission outcomes** I’ve shared: Erasmus Mundus DREAM, DAAD TGGS (RWTH Aachen / KMUTNB), Türkiye Bursları, KAIST, and Universiti Malaya.
