@@ -2,7 +2,7 @@
 
 **[Follow me on GitHub](https://github.com/MujtabaFarrukh)** · **[Give this repo a star](https://github.com/MujtabaFarrukh/Scholarship-Application-Documents#readme)** · **[Fork it](https://github.com/MujtabaFarrukh/Scholarship-Application-Documents/fork)**
 
-A practical library of **15 application PDFs**: statements of purpose, academic CVs, recommendation letters, and scholarship guides.
+A practical library of **14 application PDFs**: statements of purpose, academic CVs, recommendation letters, and a scholarship guide.
 
 [![GitHub stars](https://img.shields.io/github/stars/MujtabaFarrukh/Scholarship-Application-Documents?style=flat-square&label=Stars)](https://github.com/MujtabaFarrukh/Scholarship-Application-Documents/stargazers) [![GitHub forks](https://img.shields.io/github/forks/MujtabaFarrukh/Scholarship-Application-Documents?style=flat-square&label=Forks)](https://github.com/MujtabaFarrukh/Scholarship-Application-Documents/forks) ![README badge hits](https://visitor-badge.laobi.icu/badge?page_id=MujtabaFarrukh.Scholarship-Application-Documents&left_text=README%20hits)
 
@@ -19,7 +19,6 @@ Start with [my Erasmus Mundus DREAM SOP](SOP/SOP%20-%20Erasmus%20DREAM%20-%20Eng
 | What you need | Where to look |
 | --- | --- |
 | A starting point for your application | [Scholarship Guide (PDF)](Scholarship%20Guide.pdf) |
-| Ranking Türkiye Scholarships university choices | [University selection manual (PDF)](Turkish%20Government%20Scholarship/Turkiye_Scholarships_University_Selection.pdf) |
 | Examples of how to tell your academic story | [6 statements of purpose](#statements-of-purpose) |
 | Examples of how to organize your experience | [3 academic CVs](#academic-cvs) |
 | Examples of how referees support an application | [4 recommendation letters](#recommendation-letters) |
