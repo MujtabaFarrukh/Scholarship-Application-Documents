@@ -4,6 +4,8 @@
 
 A practical library of **14 application PDFs**: statements of purpose, academic CVs, recommendation letters, and a scholarship guide.
 
+**New: [Scholarship Handbook 2027 (PDF)](Scholarship%20Handbook%202027.pdf)**. It has a document checklist, score targets, a deadline calendar, professor email templates, and official links for 52 scholarships and funding routes. Facts were checked in December 2026; each entry shows whether its dates are checked, expected, or still need verifying.
+
 [![GitHub stars](https://img.shields.io/github/stars/MujtabaFarrukh/Scholarship-Application-Documents?style=flat-square&label=Stars)](https://github.com/MujtabaFarrukh/Scholarship-Application-Documents/stargazers) [![GitHub forks](https://img.shields.io/github/forks/MujtabaFarrukh/Scholarship-Application-Documents?style=flat-square&label=Forks)](https://github.com/MujtabaFarrukh/Scholarship-Application-Documents/forks) ![README badge hits](https://visitor-badge.laobi.icu/badge?page_id=MujtabaFarrukh.Scholarship-Application-Documents&left_text=README%20hits)
 
 <sub>The visitor badge counts hits reported by a third-party counter, not verified unique GitHub visitors.</sub>
@@ -18,6 +20,7 @@ Start with [my Erasmus Mundus DREAM SOP](SOP/SOP%20-%20Erasmus%20DREAM%20-%20Eng
 
 | What you need | Where to look |
 | --- | --- |
+| Where to apply, deadlines, and email templates | [Scholarship Handbook 2027 (PDF)](Scholarship%20Handbook%202027.pdf) |
 | A starting point for your application | [Scholarship Guide (PDF)](Scholarship%20Guide.pdf) |
 | Examples of how to tell your academic story | [6 statements of purpose](#statements-of-purpose) |
 | Examples of how to organize your experience | [3 academic CVs](#academic-cvs) |
